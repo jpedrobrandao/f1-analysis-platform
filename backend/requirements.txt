@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pandas
+fastf1
+python-dotenv
